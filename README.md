@@ -110,3 +110,7 @@ Les fiches agrandissent certaines de ces images à environ 308 × 352 pixels. Le
 La passe indépendante ci-dessus repose sur l'archive du 29 décembre ; les constats de l'audit initial du 31 décembre sont également résumés lorsque pertinents. Aucun nouvel état de combat invalide n'a été détecté dans cette passe archivée. Ces chiffres ne garantissent pas l'absence de bugs dans toutes les combinaisons ni sur le serveur actuel.
 
 Les détails de sécurité, les données privées et les tests nécessitant un environnement de recette ne sont pas publiés. Merci à l'équipe Kitsu pour la possibilité de remonter ces anomalies.
+
+## 8. Vérification défensive complémentaire
+
+512 relectures hors ligne de combats contenant uniquement des actions légales ont produit le même résultat, le même nombre de tours et le même nombre de survivants que les exécutions initiales (512/512). Ce test vérifie la reproductibilité du moteur archivé, **pas** l'efficacité du système anti-triche déployé. Aucun contournement de protection, automatisme de jeu en production ou test sur les sanctions n’a été réalisé. L'évaluation du dispositif anti-triche et de ses faux positifs nécessite la coopération du développeur dans un environnement autorisé.
