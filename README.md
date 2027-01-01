@@ -19,6 +19,8 @@ Ces deux signalements complètent le rapport historique ci-dessous ; les six dos
 
 | Catégorie | Observation | Statut |
 |---|---|---|
+| Bug (nouveau) | Dégâts de zone incorrects après un K.O. — Rock Lee et 543 cartes de base | Reproduit hors ligne |
+| Visual (nouveau) | Son Goku Super Saiyan Blue UR/UR-X — source image HTTP 404 | À confirmer en jeu |
 | Website | Avertissement de sauvegarde trop volumineuse | Observé en direct ; conséquences à vérifier en ticket |
 | Bug | Durée de certains buffs et malus | Reproduit hors ligne |
 | Bug | Diavolo : bonus de la prochaine attaque | Reproduit hors ligne |
