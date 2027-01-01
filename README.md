@@ -6,6 +6,15 @@ L'objectif de ce dossier est de signaler les anomalies et d'aider l'équipe Kits
 
 > Les simulations locales ne permettent pas de certifier le comportement du serveur officiel. Aucun paiement, échange, invocation, réclamation de récompense ou autre manipulation de l'économie n'a été exécuté dans le cadre de cet audit.
 
+## Complément du 1er janvier 2027 — deux nouveaux signalements
+
+**[Télécharger le rapport HTML interactif](Kitsu-QA-Nouveaux-Signalements.html)** — liste consultable des cartes, noms, raretés et identifiants. Sur GitHub, utiliser le bouton de téléchargement du fichier puis l’ouvrir dans un navigateur.
+
+- **Dégâts de zone incorrects après un K.O.** : 543 cartes de base (1 086 fiches avec variantes), reproduit hors ligne sur le moteur du 31 décembre. Exemple : Rock Lee SR, une technique qui tue la cible centrale oublie le voisin droit.
+- **Illustration de Son Goku (Super Saiyan Blue) UR et UR-X** : la source référencée renvoyait HTTP 404. L’affichage final reste à confirmer en jeu.
+
+Ces deux signalements complètent le rapport historique ci-dessous ; les six dossiers déjà signalés ne sont pas répétés dans le fichier HTML. Aucun bug critique confirmé sur le serveur officiel.
+
 ## Synthèse
 
 | Catégorie | Observation | Statut |
